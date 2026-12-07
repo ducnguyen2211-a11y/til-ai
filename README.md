@@ -1,6 +1,6 @@
 # TIL: AI development
 
-Short notes on things I tried or learned while building apps with Claude Code and AI agents: tools, prompt patterns, agent setups, and mistakes worth not repeating. One note per file, newest first.
+Short notes on things I tried or learned while building apps with AI: tools, prompt patterns, agent setups, and mistakes worth not repeating. One note per file, newest first.
 
 ## Log
 
